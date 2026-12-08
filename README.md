@@ -28,12 +28,12 @@ This repository powers the Pip Install Python Components docs site. To make it e
 
    **Windows (PowerShell):**
    ```powershell
-   .venv\\Scripts\\Activate.ps1
+   .venv\Scripts\Activate.ps1
    ```
 
    **Windows (Command Prompt):**
    ```bat
-   .venv\\Scripts\\activate.bat
+   .venv\Scripts\activate.bat
    ```
 
 2. Install only the dependencies needed for the runner you want to test:

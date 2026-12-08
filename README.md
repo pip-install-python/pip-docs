@@ -10,20 +10,44 @@ This repository powers the Pip Install Python Components docs site. To make it e
 
 ## Running a runner
 
-1. Create/activate a virtual environment (recommended):
+1. Create and activate a virtual environment (recommended):
+
+   From the repository root, create the environment:
+
    ```bash
    cd pip-docs
    python -m venv .venv
-   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
    ```
-2. Install only the deps needed for the runner you want to test:
+
+   Activate it using the command for your shell:
+
+   **macOS / Linux (bash or zsh):**
+   ```bash
+   source .venv/bin/activate
+   ```
+
+   **Windows (PowerShell):**
+   ```powershell
+   .venv\\Scripts\\Activate.ps1
+   ```
+
+   **Windows (Command Prompt):**
+   ```bat
+   .venv\\Scripts\\activate.bat
+   ```
+
+2. Install only the dependencies needed for the runner you want to test:
+
    ```bash
    pip install -r runners/full_calendar/requirements.txt
    ```
+
 3. Start the Dash app:
+
    ```bash
    python runners/full_calendar/run.py
    ```
+
    The app listens on `http://127.0.0.1:8059` by default.
 
 Each runner automatically adds the repo root to `PYTHONPATH` and reuses the shared `assets/` directory, so the demos behave the same way they do inside the full docs build.
